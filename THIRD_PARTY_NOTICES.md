@@ -29,4 +29,6 @@ Windows 发行包中包含 Unreal Engine 4.27 的运行时分发文件，其使�
 
 ## 字体
 
-SimHei 为第三方专有字体，本仓库和 Windows 发行包均不包含该字体。游戏运行时会使用系统已安装的 SimHei 字体作为中文界面字体回退。
+游戏中文界面字体使用思源黑体（Source Han Sans SC Regular）。该字体版权归 Adobe 所有，采用 SIL Open Font License 1.1，完整许可文本见 `ThirdPartyNotices-SourceHanSans-OFL.txt`。为兼容现有的字体加载代码，游戏内的字体文件沿用 `Content/CampusGame/UI/simhei.ttf` 文件名。
+
+SimHei（中易黑体）为第三方专有字体，本仓库和 Windows 发行包均不包含该字体。
