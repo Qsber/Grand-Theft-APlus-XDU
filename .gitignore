@@ -1,0 +1,17 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/WindowsNoEditor/
+Plugins/AirSim/Binaries/
+Plugins/AirSim/Intermediate/
+*.pdb
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

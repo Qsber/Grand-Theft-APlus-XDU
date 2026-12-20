@@ -1,0 +1,30 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "4.27",
+    "Category": "",
+    "Description": "Grand Theft A+: XDU · 侠盗绩点手",
+    "Modules": [
+        {
+            "Name": "XidianCampusAirSim",
+            "Type": "Runtime",
+            "LoadingPhase": "Default",
+            "AdditionalDependencies": [
+                "AirSim"
+            ]
+        }
+    ],
+    "Plugins": [
+        {
+            "Name": "AirSim",
+            "Enabled": true
+        },
+        {
+            "Name": "SteamVR",
+            "Enabled": false
+        },
+        {
+            "Name": "EditorScriptingUtilities",
+            "Enabled": true
+        }
+    ]
+}

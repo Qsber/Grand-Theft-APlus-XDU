@@ -1,0 +1,76 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "ViewMode": "SpringArmChase",
+  "ApiServerPort": 41451,
+  "LocalHostIp": "127.0.0.1",
+  "RpcEnabled": true,
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "AutoCreate": true,
+      "Cameras": {
+        "front_custom": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 1920,
+              "Height": 1080,
+              "FOV_Degrees": 90
+            }
+          ],
+          "X": 0.5,
+          "Y": 0.0,
+          "Z": 0.1,
+          "Pitch": 0.0,
+          "Roll": 0.0,
+          "Yaw": 0.0
+        },
+        "bottom_custom": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 1920,
+              "Height": 1080,
+              "FOV_Degrees": 90
+            },
+            {
+              "ImageType": 2,
+              "Width": 256,
+              "Height": 144,
+              "FOV_Degrees": 90
+            }
+          ],
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.1,
+          "Pitch": -90.0,
+          "Roll": 0.0,
+          "Yaw": 0.0
+        },
+        "ground_cam": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 1920,
+              "Height": 1080,
+              "FOV_Degrees": 90
+            },
+            {
+              "ImageType": 2,
+              "Width": 256,
+              "Height": 144,
+              "FOV_Degrees": 90
+            }
+          ],
+          "X": 0.5,
+          "Y": 0.0,
+          "Z": 0.1,
+          "Pitch": -45.0,
+          "Roll": 0.0,
+          "Yaw": 0.0
+        }
+      }
+    }
+  }
+}

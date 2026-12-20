@@ -1,0 +1,14 @@
+*.blend filter=lfs diff=lfs merge=lfs -text
+"Content/CampusGame/UI/Art/MapBase.png" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/BlenderImport/r191_mesh_01357.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/BlenderImport/r191_mesh_01380.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/BlenderImport/r191_mesh_02710.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/BlenderImport/r191_mesh_02711.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/BlenderImport/r191_mesh_02712.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/OptMaterials/MergedZones/MZ_011.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Content/OptMaterials/Textures/kloppenheim_06_puresky.uasset" filter=lfs diff=lfs merge=lfs -text
+"Content/Maps/Campus_Game.umap" filter=lfs diff=lfs merge=lfs -text
+"Plugins/AirSim/Content/StarterContent/Textures/T_MacroVariation.uasset" filter=lfs diff=lfs merge=lfs -text
+"Plugins/AirSim/Content/Weather/WeatherFX/Textures/T_Perlin_Noise_M.uasset" filter=lfs diff=lfs merge=lfs -text
+"Plugins/AirSim/Source/AirLib/deps/MavLinkCom/lib/x64/Release/MavLinkCom.lib" filter=lfs diff=lfs merge=lfs -text
+"Plugins/AirSim/Source/AirLib/lib/x64/Release/AirLib.lib" filter=lfs diff=lfs merge=lfs -text
